@@ -59,7 +59,7 @@ ncbi-macsy run "Escherichia coli" \
   --macsyfinder-jobs 4 \
   --macsyfinder-model TXSScan \
   --component-matrix \
-  --log-file \
+  --log-file
 ```
 
 This will:
